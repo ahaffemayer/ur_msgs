@@ -11,6 +11,7 @@ find_package(std_msgs REQUIRED)
 
 set(msg_files
   msg/Analog.msg
+  msg/ControlMode.msg
   msg/Digital.msg
   msg/IOStates.msg
   msg/RobotStateRTMsg.msg
