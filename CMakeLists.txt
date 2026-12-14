@@ -16,6 +16,7 @@ set(msg_files
   msg/IOStates.msg
   msg/RobotStateRTMsg.msg
   msg/MasterboardDataMsg.msg
+  msg/RobotMode.msg
   msg/RobotModeDataMsg.msg
   msg/ToolDataMsg.msg
   msg/ToolDataT1Msg.msg

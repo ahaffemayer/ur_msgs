@@ -13,7 +13,7 @@ bool is_emergency_stopped
 bool is_protective_stopped
 bool is_program_running
 bool is_program_paused
-int8 robot_mode
+int8 robot_mode  # one of the RobotMode constants
 uint8 control_mode  # one of the ControlMode constants
 float64 target_speed_fraction
 float64 speed_scaling
